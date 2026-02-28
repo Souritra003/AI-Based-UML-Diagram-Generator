@@ -1,0 +1,82 @@
+"""
+Example SRS document for testing the UML Diagram Generator.
+"""
+
+# Online Learning Management System - Software Requirements Specification
+
+## 1. Introduction
+
+The Online Learning Management System (OLMS) is a web-based platform designed to facilitate 
+remote education. Students can enroll in courses, access learning materials, and submit assignments. 
+Instructors can manage courses, upload content, and grade student submissions.
+
+## 2. System Components
+
+### 2.1 Core Entities
+
+- **Student**: Represents a learner with attributes like studentId, name, email, and enrolledCourses
+- **Instructor**: Represents a teacher with attributes like instructorId, name, email, and taughtCourses
+- **Course**: Represents a course with attributes like courseId, title, description, and enrolledStudents
+- **Assignment**: Represents coursework with attributes like assignmentId, title, dueDate, and submissions
+- **Submission**: Represents student work submission with studentId, assignmentId, submissionDate, and grade
+- **Material**: Represents learning content with materialId, title, type, and courseId
+
+### 2.2 User Roles
+
+The system supports different user types:
+- **Administrator**: Manages users and system configuration
+- **Instructor**: Creates courses, uploads materials, grades assignments
+- **Student**: Enrolls in courses, downloads materials, submits assignments
+
+## 3. Functional Requirements
+
+### 3.1 User Management
+- User registration and authentication
+- Password reset functionality
+- Profile management
+- Role-based access control
+
+### 3.2 Course Management
+- Create course by instructor
+- Add students to course
+- Manage course materials
+- Archive completed courses
+
+### 3.3 Assignment Handling
+- Create assignments by instructors
+- Set assignment deadlines
+- Submit assignments by students
+- Grade submissions
+
+### 3.4 Content Management
+- Upload learning materials
+- Download course content
+- Search materials
+- Tag materials by category
+
+## 4. Relationships
+
+- Student enrolls in multiple Courses
+- Course contains multiple Materials
+- Instructor teaches multiple Courses
+- Course has multiple Assignments
+- Student submits Assignments
+- Assignment receives multiple Submissions
+- Submission evaluated by grading System
+
+## 5. Advanced Features
+
+- Progress tracking system
+- Notification service for announcements
+- Discussion forum for student interaction
+- Reporting and analytics dashboard
+- Backup and recovery mechanisms
+- Performance optimization through caching
+
+## 6. Non-Functional Requirements
+
+- System should support 1000 concurrent users
+- Response time < 2 seconds
+- 99.9% availability
+- Data encryption for sensitive information
+- Scalable architecture using cloud services
